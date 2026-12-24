@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/microservice-ss09-ls01.iml" filepath="$PROJECT_DIR$/.idea/microservice-ss09-ls01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pharmacy-service/pharmacy-service/pharmacy-service.iml" filepath="$PROJECT_DIR$/pharmacy-service/pharmacy-service/pharmacy-service.iml" />
     </modules>
   </component>
 </project>
